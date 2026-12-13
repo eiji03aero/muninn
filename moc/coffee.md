@@ -25,6 +25,7 @@ tags: [moc]
 - [[peru-coffee-is-smallholder-organic-with-mild-rounded-chocolate-and-nut-flavors]] — ペルーは小規模農家の有機栽培。酸が丸いので深煎りの土台に向く
 - [[brazil-abic-grades-tradicional-superior-gourmet-are-printed-on-the-bag]] — 袋の Tradicional / Gourmet は商品名ではなく品質等級。欠点豆とロブスタの許容が違う
 - [[coffee-bag-origin-list-is-ordered-by-blend-ratio]] — 生豆生産国名は配合比率の多い順。先頭に書かれた国がその袋の主役
+- [[compare-the-seller-and-factory-fields-on-a-food-label-to-see-who-made-it]] — 裏の表示から作り手を読む。「販売者」と「製造所」の法人名を見比べれば委託か自社かが分かる
 - [[roasted-coffee-goes-flat-and-papery-as-it-stales]] — 焙煎後の劣化。脂質酸化とCO2抜けで平坦・紙っぽくなる。飲み頃は焙煎後7〜21日
 - [[one-way-degassing-valve-keeps-ground-coffee-fresh-until-the-bag-is-opened]] — バルブが止めるのは酸化の時計だけ。ガス（泡）の時計は袋の中でも進む
 - [[freshly-roasted-coffee-is-closed-and-needs-a-few-days-to-open-up]] — 鮮度には山がある。新しすぎても味は出ない（失敗は2種類）
@@ -39,6 +40,7 @@ tags: [moc]
 ## 欠点を読む
 
 - [[green-vegetative-flavors-signal-underdeveloped-roasting]] — 青臭さ・野菜っぽさは焙煎不足のサイン。抽出不足との切り分けは「青さの有無」
+- [[a-cup-that-is-sour-and-over-extracted-at-once-points-to-uneven-extraction]] — 酸と過抽出が同居して甘みだけ抜けるのは不均一の指紋。片側だけの処方では直らない
 
 ## 味わい方・評価のしかた
 
@@ -62,6 +64,7 @@ tags: [moc]
 - [[fines-over-extract-because-of-their-surface-area-so-removing-them-removes-astringency]] — 渋みの主犯は微粉。取り除くと渋みだけ落ちるが、ボディも一緒に痩せる
 - [[grind-size-has-to-match-the-contact-time-of-the-brewing-method]] — 挽き目と器具はセット。粗挽きを短時間のドリップに流用すると素通りする
 - [[a-coarse-grind-lacks-surface-area-so-compensate-with-time-heat-and-agitation]] — 挽き直せないときの対処。温度を下げるのは逆効果（過抽出の対策）
+- [[darker-roasts-extract-faster-so-they-want-lower-water-temperature]] — 焙煎度ごとに湯温を変える理由。粉で買った豆では湯温が最大の変数になる
 - [[steeping-first-then-filtering-through-paper-combines-immersion-time-with-paper-clarity]] — 浸漬の時間と紙のクリーンさを両取りする。ただし濾過の時間も抽出に乗る
 - [[dripper-flow-rate-is-set-by-the-device-so-it-has-to-match-the-grind]] — 流速はドリッパーの形で決まっている。V60は速く敏感、カリタウェーブは寛容
 - [[coffee-extracts-acids-first-then-sweetness-then-bitterness]] — 酸→甘み→苦味の順に出る。抽出不足は酸っぱく、過抽出は渋い
