@@ -9,6 +9,7 @@ on:
       - 'moc/**'
       - 'atlas/**'
       - 'logs/**'
+      - 'writings/**'
       - 'web/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
