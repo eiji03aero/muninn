@@ -23,6 +23,7 @@ srs:
 - [[argentina-2026-world-cup-runners-up]] — 引退の起点になった大会（別れの手紙はこの2日後に書かれた）
 - [[messi-all-time-world-cup-top-scorer]] — 代表キャリアの最後に残した記録
 - [[fifa-merged-september-and-october-international-windows-from-2026]] — お別れの3連戦が組まれた統合ウィンドウ
+- [[messi-finished-argentina-career-with-208-caps-and-126-goals]] — その最後の試合の結果と通算記録
 - [[argentina-nt/profile]] — このフォローの前提が変わった出来事
 
 ## Sources

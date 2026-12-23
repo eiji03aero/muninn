@@ -19,6 +19,8 @@ tags: [moc]
 - [[otamendi-retired-from-argentina-after-2026-world-cup]] — 大会後の世代交代第一歩。17年・139キャップの守備リーダーが代表引退。
 - [[messi-all-time-world-cup-top-scorer]] — メッシが2026で通算W杯得点王＆シルバーボール。
 - [[messi-retired-from-argentina-in-2026-after-21-years]] — 2026-08-31に代表引退を表明。最後の代表戦は10/6のベナン戦。
+- [[messi-finished-argentina-career-with-208-caps-and-126-goals]] — 通算208試合126得点で終幕。最後のベナン戦（3-0）でもPK1点と2アシスト。
+- [[scaloni-extended-argentina-contract-through-2030-world-cup]] — 2026-11-12に契約延長。2030 W杯まで指揮し、代表を3大会で率いる初の監督へ。
 - [[argentina-badge-three-stars-1978-1986-2022]] — エンブレム3つ星の意味。1986＝マラドーナ、2022＝メッシ。
 - [[mastantuono-youngest-official-debutant-for-argentina]] — 代表の「最年少デビュー」は公式戦か親善試合かで答えが変わる（マラドーナとの線引き）。
 - [[jorge-messi-father-and-lifelong-agent-died-in-2026]] — メッシの父は生涯の代理人でもあった。2026-08-08に死去。
