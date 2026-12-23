@@ -8,7 +8,7 @@ group: MF
 role: 攻撃的MF / トップ下（左利き）
 club: Como
 status: active
-deep_dive: false
+deep_dive: true
 generation: next
 strengths: [左足の創造性とラストパス, 狭い局面での持ち出し, 得点関与の多さ, 若くして主力の責任を背負える]
 developing: [ビッグクラブの強度で同じ影響力を出せるか, 守備タスクの分担]

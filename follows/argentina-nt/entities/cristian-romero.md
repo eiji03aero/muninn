@@ -8,7 +8,7 @@ group: DF
 role: センターバック
 club: Atlético Madrid
 status: active
-deep_dive: false
+deep_dive: true
 strengths: [前に出る攻撃的守備, タックル, 空中戦, 危険察知が早い, ボールを持てる]
 developing: [攻撃性が無謀なチャレンジ/カードに転じる]
 clips:

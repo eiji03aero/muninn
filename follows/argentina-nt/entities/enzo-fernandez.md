@@ -8,7 +8,7 @@ group: MF
 role: 深い位置/中央MF
 club: Manchester City
 status: active
-deep_dive: true
+deep_dive: false
 strengths: [一級のパスレンジと前進, テンポ管理, 豊富なスタミナ, ボックス侵入（2026準決勝で同点弾）]
 developing: [強度の高いプレス下でロストしうる, 守備ポジショニング, 熱くなって不要なカードを受ける（2026決勝で退場）]
 clips:

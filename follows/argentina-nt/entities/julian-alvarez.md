@@ -8,7 +8,7 @@ group: FW
 role: フォワード / セカンドストライカー
 club: Atlético Madrid
 status: active
-deep_dive: true
+deep_dive: false
 strengths: [賢い動き出し, 無尽蔵のプレス, 両足の決定力, 多様性, 大舞台のスーパーゴール]
 developing: [ローテで起用を共有, 2026大会は出だし低調, 移籍志願の余波でホームサポーターの逆風（2026-08）]
 clips:
