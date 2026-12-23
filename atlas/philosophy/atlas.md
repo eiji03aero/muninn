@@ -13,6 +13,10 @@ routes:
     label: 分野でたどる
     desc: 哲学の地図（5分野）を起点に、「知るとは何か」を巡って合理論・経験論・カントへ、そしてカントの主著『純粋理性批判』の中身まで。
     order: [what-is-philosophy, branches-of-philosophy, epistemology, rationalism, empiricism, kant-synthesis, critique-of-pure-reason]
+  - id: kant
+    label: カントでたどる
+    desc: 「分野でたどる」で合理論・経験論まで読んだ人向け。カントの認識論（総合と『純粋理性批判』）から、倫理（定言命法）・美（『判断力批判』）・政治（啓蒙と永遠平和）へ、彼が考えたことを一通り読む。
+    order: [kant-synthesis, critique-of-pure-reason, kant-categorical-imperative, kant-critique-of-judgment, kant-perpetual-peace]
 ---
 
 ## このアトラスについて
